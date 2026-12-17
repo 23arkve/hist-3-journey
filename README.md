@@ -1,4 +1,4 @@
-# hist-3-journey — *Home, and Onward*
+*Home, and Onward*
 
 Interactive 3D train journey built with **React + Vite + React Three Fiber (`@react-three/fiber` + `@react-three/drei`)** for History 3. Scroll through the full reflection essay (`reflection-final.md`) to ride one continuous railway from warm Tarlac plains, up through present-day Session Road in Baguio like a tram (with multi-storey shops and cafés, jeepneys, taxis, passersby, pine-and-house-packed hills, drifting fog, and waving friends), and out into dreamy sunny rolling blue-and-purple flower hills under a bright blue sky.
 
